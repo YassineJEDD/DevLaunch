@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevLaunch - La Plateforme Fullstack Complète</title>
+    <link rel="icon" type="image/png" href="assets/images/DevLaunch.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-100">
+    
+    <!-- Navigation -->
+    <nav class="border-b border-gray-800 bg-gray-950/50 backdrop-blur-sm fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-8">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <img src="assets/images/DevLaunch.png" alt="DevLaunch Logo" class="w-8 h-8 rounded">
+                        <span class="text-xl font-bold">DevLaunch</span>
+                    </a>
+                    
+                    <div class="hidden md:flex space-x-6">
+                        <a href="produits.html" class="text-gray-300 hover:text-white transition">Produit</a>
+                        <a href="contacts.html" class="text-gray-300 hover:text-white transition">Contacts</a>
+                        <a href="pricing.html" class="text-gray-300 hover:text-white transition">Tarifs</a>
+                        <a href="docs.html" class="text-gray-300 hover:text-white transition">Documentation</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="hidden md:block text-gray-300 hover:text-white transition px-4 py-2">
+                        Se Connecter
+                    </a>
+                    <a href="signup.html" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2 rounded-md transition">
+                        Commencer
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-4xl mx-auto mb-12">
+                <h1 class="text-5xl md:text-8xl mb-6 bg-gradient-to-r from-brand-400 to-emerald-400 bg-clip-text text-transparent">
+                    De zéro à des millions <br /> en un week-end
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-400 mb-8">
+                    DevLaunch te permet de créer des applications complètes en quelques minutes. Frontend, backend, base de données - tout ce dont tu as besoin.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4 mb-16">
+                    <a href="signup.html" class="bg-brand-500 hover:bg-brand-600 text-white px-8 py-3 rounded-md text-lg font-medium transition">
+                        Lance ton App
+                    </a>
+                    <a href="docs.html" class="border border-gray-700 hover:border-gray-600 text-white px-8 py-3 rounded-md text-lg font-medium transition">
+                        Documentation
+                    </a>
+                </div>
+            </div>
+
+            <!-- Code Example -->
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-gray-900 border border-gray-800 rounded-lg overflow-hidden">
+                    <div class="bg-gray-800 px-4 py-2 flex items-center justify-between border-b border-gray-700">
+                        <span class="text-sm text-gray-400">JavaScript</span>
+                        <div class="flex space-x-2">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                        </div>
+                    </div>
+                    <div class="p-6 font-mono text-sm">
+                        <div class="text-gray-500">// Application complète en quelques minutes</div>
+                        <div class="text-purple-400">const</div> <div class="text-blue-400 inline">{ data, error }</div> = <div class="text-purple-400 inline">await</div> <div class="text-blue-300 inline">DevLaunch.auth</div>.<div class="text-yellow-300 inline">signUp</div>({
+                        <div class="ml-4">email: <span class="text-green-400">'example@email.com'</span>,</div>
+                        <div class="ml-4">password: <span class="text-green-400">'example-password'</span>,</div>
+                        })
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 bg-gradient-to-b from-gray-950 to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Tout pour votre application complète</h2>
+                <p class="text-xl text-gray-400">Du frontend à la base de données - créez des applications complètes sans complexité</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Database -->
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6 hover:border-brand-500 transition">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Base de données</h3>
+                    <p class="text-gray-400">Base de données Postgres complète avec APIs instantanées. Interrogez vos données depuis n'importe où dans votre application.</p>
+                </div>
+
+                <!-- Authentication -->
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6 hover:border-brand-500 transition">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Authentification</h3>
+                    <p class="text-gray-400">Gestion complète des utilisateurs avec email, connexions sociales et sécurité au niveau des lignes intégrée.</p>
+                </div>
+
+                <!-- Storage -->
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6 hover:border-brand-500 transition">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9a2 2 0 00-2 2v5a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Stockage</h3>
+                    <p class="text-gray-400">Stockez et servez tous types de fichiers, images et vidéos avec optimisation automatique et livraison CDN.</p>
+                </div>
+
+                <!-- Realtime & APIs -->
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6 hover:border-brand-500 transition">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Temps réel & APIs</h3>
+                    <p class="text-gray-400">APIs instantanées et abonnements en temps réel. Créez des applications dynamiques et en direct sans effort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Approuvé par les développeurs fullstack du monde entier</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-brand-500 mb-2">1M+</div>
+                    <div class="text-gray-400">Développeurs</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-brand-500 mb-2">100K+</div>
+                    <div class="text-gray-400">Applications</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-brand-500 mb-2">99.9%</div>
+                    <div class="text-gray-400">Disponibilité</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-brand-500 mb-2">50+</div>
+                    <div class="text-gray-400">Pays</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 bg-gray-950 py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-8">
+                <div class="col-span-2 md:col-span-1">
+                    <a href="index.html" class="flex items-center space-x-2 mb-4">
+                        <img src="assets/images/DevLaunch.png" alt="DevLaunch Logo" class="w-8 h-8 rounded">
+                        <span class="text-xl font-bold">DevLaunch</span>
+                    </a>
+                    <p class="text-gray-400 text-sm">La plateforme fullstack complète pour les applications modernes.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Produit</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="docs.html" class="hover:text-white transition">Base de données</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Authentification</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Stockage</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Temps réel</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Ressources</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="docs.html" class="hover:text-white transition">Documentation</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Guides</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition">Tarifs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Entreprise</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">À propos</a></li>
+                        <li><a href="#" class="hover:text-white transition">Carrières</a></li>
+                        <li><a href="#" class="hover:text-white transition">Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition">Confidentialité</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Communauté</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">GitHub</a></li>
+                        <li><a href="#" class="hover:text-white transition">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition">Discord</a></li>
+                        <li><a href="#" class="hover:text-white transition">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 DevLaunch. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

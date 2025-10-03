@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - DevLaunch</title>
+    <link rel="icon" type="image/png" href="assets/images/DevLaunch.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-100">
+    
+    <!-- Navigation -->
+    <nav class="border-b border-gray-800 bg-gray-950/50 backdrop-blur-sm fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-8">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <img src="assets/images/DevLaunch.png" alt="DevLaunch Logo" class="w-8 h-8 rounded">
+                        <span class="text-xl font-bold">DevLaunch</span>
+                    </a>
+                    
+                    <div class="hidden md:flex space-x-6">
+                        <a href="produits.html" class="text-white transition">Produit</a>
+                        <a href="contacts.html" class="text-gray-300 hover:text-white transition">Contacts</a>
+                        <a href="pricing.html" class="text-gray-300 hover:text-white transition">Tarifs</a>
+                        <a href="docs.html" class="text-gray-300 hover:text-white transition">Documentation</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="hidden md:block text-gray-300 hover:text-white transition px-4 py-2">
+                        Se Connecter
+                    </a>
+                    <a href="signup.html" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2 rounded-md transition">
+                        Commencer
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                Une plateforme complète pour
+                <span class="bg-gradient-to-r from-brand-400 to-emerald-400 bg-clip-text text-transparent">
+                    <br>créer plus rapidement
+                </span>
+            </h1>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-12">
+                DevLaunch regroupe tout ce dont vous avez besoin pour créer, lancer et faire évoluer votre application. Base de données, authentification, stockage, API en temps réel - tout dans une plateforme unifiée.
+            </p>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            
+            <!-- Database Product -->
+            <div class="mb-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-2 mb-6">
+                            <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"></path>
+                            </svg>
+                            <span class="text-brand-500 font-medium">Base de Données</span>
+                        </div>
+                        <h2 class="text-4xl font-bold mb-4">Postgres avec APIs instantanées</h2>
+                        <p class="text-gray-400 text-lg mb-6">
+                            Chaque projet DevLaunch inclut une base de données Postgres complète avec des APIs REST et GraphQL générées automatiquement. Interrogez vos données depuis n'importe où avec notre client JavaScript intuitif.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">APIs REST et GraphQL auto-générées</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Éditeur SQL intégré dans le tableau de bord</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Relations et jointures puissantes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Sauvegardes automatiques</span>
+                            </li>
+                        </ul>
+                        <a href="docs.html" class="inline-flex items-center text-brand-500 hover:text-brand-400 font-medium transition">
+                            Explorer la documentation
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="bg-gray-900 border border-gray-800 rounded-lg overflow-hidden">
+                        <div class="bg-gray-800 px-4 py-2 border-b border-gray-700">
+                            <span class="text-sm text-gray-400">Requête de base de données</span>
+                        </div>
+                        <div class="p-6 font-mono text-sm">
+                            <div class="text-gray-500">// Requêtes simples et puissantes</div>
+                            <div class="text-purple-400">const</div> <span class="text-blue-400">{ data, error }</span> = <span class="text-purple-400">await</span> <span class="text-blue-300">DevLaunch</span>
+                            <div class="ml-4">.<span class="text-yellow-300">from</span>(<span class="text-green-400">'users'</span>)</div>
+                            <div class="ml-4">.<span class="text-yellow-300">select</span>(<span class="text-green-400">'*, posts(*)'</span>)</div>
+                            <div class="ml-4">.<span class="text-yellow-300">eq</span>(<span class="text-green-400">'status'</span>, <span class="text-green-400">'active'</span>)</div>
+                            <div class="ml-4">.<span class="text-yellow-300">order</span>(<span class="text-green-400">'created_at'</span>, { <span class="text-blue-400">ascending:</span> <span class="text-orange-400">false</span> })</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Authentication Product -->
+            <div class="mb-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <div class="bg-gray-900 border border-gray-800 rounded-lg overflow-hidden">
+                            <div class="bg-gray-800 px-4 py-2 border-b border-gray-700">
+                                <span class="text-sm text-gray-400">Authentification utilisateur</span>
+                            </div>
+                            <div class="p-6 font-mono text-sm">
+                                <div class="text-gray-500">// Connexion en quelques lignes</div>
+                                <div class="text-purple-400">const</div> <span class="text-blue-400">{ user, session }</span> = <span class="text-purple-400">await</span> <span class="text-blue-300">DevLaunch.auth</span>
+                                <div class="ml-4">.<span class="text-yellow-300">signInWithPassword</span>({</div>
+                                <div class="ml-8"><span class="text-blue-400">email:</span> <span class="text-green-400">'user@email.com'</span>,</div>
+                                <div class="ml-8"><span class="text-blue-400">password:</span> <span class="text-green-400">'password'</span></div>
+                                <div class="ml-4">})</div>
+                                <br>
+                                <div class="text-gray-500">// Ou connexion sociale</div>
+                                <div class="text-purple-400">await</div> <span class="text-blue-300">DevLaunch.auth</span>.<span class="text-yellow-300">signInWithOAuth</span>({
+                                <div class="ml-4"><span class="text-blue-400">provider:</span> <span class="text-green-400">'google'</span></div>
+                                })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <div class="inline-flex items-center space-x-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-2 mb-6">
+                            <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                            </svg>
+                            <span class="text-brand-500 font-medium">Authentification</span>
+                        </div>
+                        <h2 class="text-4xl font-bold mb-4">Gestion complète des utilisateurs</h2>
+                        <p class="text-gray-400 text-lg mb-6">
+                            Système d'authentification complet avec support email, téléphone et fournisseurs OAuth sociaux. Sécurisez votre application avec Row Level Security et contrôlez l'accès aux données par utilisateur.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Email, téléphone et authentification sociale</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Authentification multi-facteurs (MFA)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Row Level Security intégrée</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Gestion des sessions automatique</span>
+                            </li>
+                        </ul>
+                        <a href="docs.html" class="inline-flex items-center text-brand-500 hover:text-brand-400 font-medium transition">
+                            Explorer la documentation
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Storage Product -->
+            <div class="mb-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-2 mb-6">
+                            <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9a2 2 0 00-2 2v5a2 2 0 01-2 2z"></path>
+                            </svg>
+                            <span class="text-brand-500 font-medium">Stockage</span>
+                        </div>
+                        <h2 class="text-4xl font-bold mb-4">Stockage de fichiers intelligent</h2>
+                        <p class="text-gray-400 text-lg mb-6">
+                            Stockez et servez n'importe quel type de fichier avec optimisation automatique, transformations d'images et livraison CDN mondiale. Contrôlez l'accès avec des politiques de sécurité granulaires.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Optimisation automatique des images</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Livraison CDN ultra-rapide</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Téléchargements résumables</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Politiques de sécurité personnalisées</span>
+                            </li>
+                        </ul>
+                        <a href="docs.html" class="inline-flex items-center text-brand-500 hover:text-brand-400 font-medium transition">
+                            Explorer la documentation
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="bg-gray-900 border border-gray-800 rounded-lg overflow-hidden">
+                        <div class="bg-gray-800 px-4 py-2 border-b border-gray-700">
+                            <span class="text-sm text-gray-400">Gestion des fichiers</span>
+                        </div>
+                        <div class="p-6 font-mono text-sm">
+                            <div class="text-gray-500">// Télécharger un fichier</div>
+                            <div class="text-purple-400">const</div> <span class="text-blue-400">{ data, error }</span> = <span class="text-purple-400">await</span> <span class="text-blue-300">DevLaunch.storage</span>
+                            <div class="ml-4">.<span class="text-yellow-300">from</span>(<span class="text-green-400">'avatars'</span>)</div>
+                            <div class="ml-4">.<span class="text-yellow-300">upload</span>(<span class="text-green-400">'user-123.png'</span>, <span class="text-blue-400">file</span>)</div>
+                            <br>
+                            <div class="text-gray-500">// URL publique avec transformations</div>
+                            <div class="text-purple-400">const</div> <span class="text-blue-400">{ data }</span> = <span class="text-blue-300">DevLaunch.storage</span>
+                            <div class="ml-4">.<span class="text-yellow-300">from</span>(<span class="text-green-400">'avatars'</span>)</div>
+                            <div class="ml-4">.<span class="text-yellow-300">getPublicUrl</span>(<span class="text-green-400">'user-123.png'</span>, {</div>
+                            <div class="ml-8"><span class="text-blue-400">transform:</span> { <span class="text-blue-400">width:</span> <span class="text-orange-400">200</span>, <span class="text-blue-400">height:</span> <span class="text-orange-400">200</span> }</div>
+                            <div class="ml-4">})</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Realtime Product -->
+            <div>
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <div class="bg-gray-900 border border-gray-800 rounded-lg overflow-hidden">
+                            <div class="bg-gray-800 px-4 py-2 border-b border-gray-700">
+                                <span class="text-sm text-gray-400">Abonnements temps réel</span>
+                            </div>
+                            <div class="p-6 font-mono text-sm">
+                                <div class="text-gray-500">// Écouter les changements en direct</div>
+                                <div><span class="text-blue-300">DevLaunch</span>.<span class="text-yellow-300">channel</span>(<span class="text-green-400">'messages'</span>)</div>
+                                <div class="ml-4">.<span class="text-yellow-300">on</span>(<span class="text-green-400">'postgres_changes'</span>, {</div>
+                                <div class="ml-8"><span class="text-blue-400">event:</span> <span class="text-green-400">'INSERT'</span>,</div>
+                                <div class="ml-8"><span class="text-blue-400">schema:</span> <span class="text-green-400">'public'</span>,</div>
+                                <div class="ml-8"><span class="text-blue-400">table:</span> <span class="text-green-400">'messages'</span></div>
+                                <div class="ml-4">}, <span class="text-blue-400">payload</span> => {</div>
+                                <div class="ml-8"><span class="text-yellow-300">console</span>.<span class="text-yellow-300">log</span>(<span class="text-green-400">'Nouveau message!'</span>, <span class="text-blue-400">payload</span>)</div>
+                                <div class="ml-4">})</div>
+                                <div class="ml-4">.<span class="text-yellow-300">subscribe</span>()</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <div class="inline-flex items-center space-x-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-2 mb-6">
+                            <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                            <span class="text-brand-500 font-medium">Temps Réel</span>
+                        </div>
+                        <h2 class="text-4xl font-bold mb-4">Applications dynamiques en direct</h2>
+                        <p class="text-gray-400 text-lg mb-6">
+                            Créez des expériences collaboratives en temps réel avec des abonnements de base de données, la présence utilisateur et la diffusion de messages. Parfait pour les chats, les tableaux de bord en direct et les applications collaboratives.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Changements de base de données en temps réel</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Suivi de présence utilisateur</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Diffusion de messages sur les canaux</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Évolutif à des millions de connexions</span>
+                            </li>
+                        </ul>
+                        <a href="docs.html" class="inline-flex items-center text-brand-500 hover:text-brand-400 font-medium transition">
+                            Explorer la documentation
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 bg-gradient-to-b from-gray-950 to-gray-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">Prêt à commencer à construire ?</h2>
+            <p class="text-xl text-gray-400 mb-8">
+                Tous les produits fonctionnent ensemble de manière transparente. Commencez gratuitement et évoluez au fur et à mesure.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="signup.html" class="bg-brand-500 hover:bg-brand-600 text-white px-8 py-3 rounded-md text-lg font-medium transition">
+                    Commencer Gratuitement
+                </a>
+                <a href="docs.html" class="border border-gray-700 hover:border-gray-600 text-white px-8 py-3 rounded-md text-lg font-medium transition">
+                    Voir la Documentation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 bg-gray-950 py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-8">
+                <div class="col-span-2 md:col-span-1">
+                    <a href="index.html" class="flex items-center space-x-2 mb-4">
+                        <img src="assets/images/DevLaunch.png" alt="DevLaunch Logo" class="w-8 h-8 rounded">
+                        <span class="text-xl font-bold">DevLaunch</span>
+                    </a>
+                    <p class="text-gray-400 text-sm">La plateforme fullstack complète pour les applications modernes.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Produit</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="docs.html" class="hover:text-white transition">Base de données</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Authentification</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Stockage</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Temps réel</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Ressources</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="docs.html" class="hover:text-white transition">Documentation</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Guides</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition">Tarifs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Entreprise</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">À propos</a></li>
+                        <li><a href="#" class="hover:text-white transition">Carrières</a></li>
+                        <li><a href="#" class="hover:text-white transition">Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition">Confidentialité</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Communauté</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">GitHub</a></li>
+                        <li><a href="#" class="hover:text-white transition">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition">Discord</a></li>
+                        <li><a href="#" class="hover:text-white transition">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 DevLaunch. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

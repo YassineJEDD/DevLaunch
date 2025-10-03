@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarifs - DevLaunch</title>
+    <link rel="icon" type="image/png" href="assets/images/DevLaunch.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-100">
+    
+    <!-- Navigation -->
+    <nav class="border-b border-gray-800 bg-gray-950/50 backdrop-blur-sm fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-8">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <img src="assets/images/DevLaunch.png" alt="DevLaunch Logo" class="w-8 h-8 rounded">
+                        <span class="text-xl font-bold">DevLaunch</span>
+                    </a>
+                    
+                    <div class="hidden md:flex space-x-6">
+                        <a href="produits.html" class="text-gray-300 hover:text-white transition">Produit</a>
+                        <a href="contacts.html" class="text-gray-300 hover:text-white transition">Contacts</a>
+                        <a href="pricing.html" class="text-white transition">Tarifs</a>
+                        <a href="docs.html" class="text-gray-300 hover:text-white transition">Documentation</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="hidden md:block text-gray-300 hover:text-white transition px-4 py-2">
+                        Se Connecter
+                    </a>
+                    <a href="signup.html" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2 rounded-md transition">
+                        Commencer
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                Tarifs prévisibles,<br>
+                <span class="bg-gradient-to-r from-brand-400 to-emerald-400 bg-clip-text text-transparent">sans surprises</span>
+            </h1>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+                Commencez à construire votre application fullstack gratuitement, puis évoluez au fur et à mesure. Toutes les fonctionnalités incluses dans chaque plan.
+            </p>
+            
+            <!-- Toggle Monthly/Annual -->
+            <div class="inline-flex items-center bg-gray-900 border border-gray-800 rounded-lg p-1 mb-12">
+                <button id="monthlyBtn" class="px-6 py-2 rounded-md bg-brand-500 text-white font-medium transition">Mensuel</button>
+                <button id="annualBtn" class="px-6 py-2 rounded-md text-gray-400 font-medium transition">Annuel <span class="text-brand-500 text-sm ml-1">Économisez 20%</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="pb-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Free Tier -->
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-8 hover:border-gray-700 transition">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Gratuit</h3>
+                        <p class="text-gray-400">Parfait pour les projets personnels et prototypes</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <div class="flex items-baseline">
+                            <span class="text-5xl font-bold" data-monthly="0" data-annual="0">0€</span>
+                            <span class="text-gray-400 ml-2 billing-period">/mois</span>
+                        </div>
+                    </div>
+                    
+                    <a href="signup.html" class="block w-full bg-gray-800 hover:bg-gray-700 text-white py-3 rounded-md font-medium transition mb-6 text-center">
+                        Commencer
+                    </a>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Jusqu'à 500MB de base de données</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Jusqu'à 1GB de stockage de fichiers</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Jusqu'à 50 000 utilisateurs actifs mensuels</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Abonnements temps réel</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Support communautaire</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Fournisseurs OAuth sociaux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pro Tier -->
+                <div class="bg-gradient-to-b from-brand-500/10 to-gray-900 border-2 border-brand-500 rounded-lg p-8 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-brand-500 text-white px-4 py-1 rounded-full text-sm font-medium">Plus Populaire</span>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Pro</h3>
+                        <p class="text-gray-400">Pour les applications en production</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <div class="flex items-baseline">
+                            <span class="text-5xl font-bold pricing-amount" data-monthly="25" data-annual="20">25€</span>
+                            <span class="text-gray-400 ml-2 billing-period">/mois</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mt-2">+ coûts d'utilisation</p>
+                    </div>
+                    
+                    <a href="signup.html" class="block w-full bg-brand-500 hover:bg-brand-600 text-white py-3 rounded-md font-medium transition mb-6 text-center">
+                        Commencer
+                    </a>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">8GB d'espace base de données</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">100GB de stockage de fichiers</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">100 000 utilisateurs actifs mensuels</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Connexions temps réel illimitées</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Support par email</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Sauvegardes quotidiennes</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Rétention des logs 7 jours</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Pas de mise en pause d'app</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enterprise Tier -->
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-8 hover:border-gray-700 transition">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Entreprise</h3>
+                        <p class="text-gray-400">Pour les applications à grande échelle</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <div class="flex items-baseline">
+                            <span class="text-5xl font-bold">Sur mesure</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mt-2">Contactez-nous pour les tarifs</p>
+                    </div>
+                    
+                    <a href="#" class="block w-full bg-gray-800 hover:bg-gray-700 text-white py-3 rounded-md font-medium transition mb-6 text-center">
+                        Contacter les Ventes
+                    </a>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Ressources dédiées</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Espace base de données illimité</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Stockage de fichiers illimité</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Bande passante illimitée</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Support prioritaire 24/7</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Contrats personnalisés & SLAs</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Conformité SOC2</span>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">Équipe de support dédiée</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-4 bg-gray-900/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12">Questions fréquemment posées</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-2">Qu'est-ce qui est inclus dans chaque plan ?</h3>
+                    <p class="text-gray-400">Tous les plans incluent l'accès à la plateforme fullstack complète : base de données avec APIs instantanées, authentification, stockage, abonnements temps réel et toutes les bibliothèques client. Vous obtenez tout ce dont vous avez besoin pour créer des applications complètes.</p>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-2">Puis-je changer de plan à tout moment ?</h3>
+                    <p class="text-gray-400">Oui, vous pouvez passer à un plan supérieur ou inférieur à tout moment. Les modifications de votre plan seront reflétées dans votre prochain cycle de facturation.</p>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-2">Y a-t-il un essai gratuit ?</h3>
+                    <p class="text-gray-400">Le plan Gratuit est disponible indéfiniment pour les projets personnels et prototypes. Pour les fonctionnalités Pro, vous pouvez commencer avec un essai de 14 jours avant d'être facturé.</p>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-2">Que se passe-t-il si je dépasse les limites de mon plan ?</h3>
+                    <p class="text-gray-400">Sur le plan Pro, vous serez facturé pour l'utilisation supplémentaire. Sur le plan Gratuit, nous vous informerons lorsque vous approchez des limites et vous pourrez passer à un plan supérieur pour continuer à construire.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">Prêt à créer votre application ?</h2>
+            <p class="text-xl text-gray-400 mb-8">Commencez à construire votre application fullstack gratuitement, puis évoluez au fur et à mesure.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="signup.html" class="bg-brand-500 hover:bg-brand-600 text-white px-8 py-3 rounded-md text-lg font-medium transition">
+                    Commencer
+                </a>
+                <a href="#" class="border border-gray-700 hover:border-gray-600 text-white px-8 py-3 rounded-md text-lg font-medium transition">
+                    Contacter les Ventes
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 bg-gray-950 py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-8">
+                <div class="col-span-2 md:col-span-1">
+                    <a href="index.html" class="flex items-center space-x-2 mb-4">
+                        <img src="assets/images/DevLaunch.png" alt="DevLaunch Logo" class="w-8 h-8 rounded">
+                        <span class="text-xl font-bold">DevLaunch</span>
+                    </a>
+                    <p class="text-gray-400 text-sm">La plateforme fullstack complète pour les applications modernes.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Produit</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="docs.html" class="hover:text-white transition">Base de données</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Authentification</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Stockage</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Temps réel</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Ressources</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="docs.html" class="hover:text-white transition">Documentation</a></li>
+                        <li><a href="docs.html" class="hover:text-white transition">Guides</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition">Tarifs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Entreprise</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">À propos</a></li>
+                        <li><a href="#" class="hover:text-white transition">Carrières</a></li>
+                        <li><a href="#" class="hover:text-white transition">Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition">Confidentialité</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Communauté</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">GitHub</a></li>
+                        <li><a href="#" class="hover:text-white transition">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition">Discord</a></li>
+                        <li><a href="#" class="hover:text-white transition">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 DevLaunch. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle functionality for pricing
+        const monthlyBtn = document.getElementById('monthlyBtn');
+        const annualBtn = document.getElementById('annualBtn');
+        const pricingAmounts = document.querySelectorAll('.pricing-amount');
+        const billingPeriods = document.querySelectorAll('.billing-period');
+        let isAnnual = false;
+
+        function updatePricing(annual) {
+            isAnnual = annual;
+            
+            // Update button styles
+            if (annual) {
+                monthlyBtn.classList.remove('bg-brand-500', 'text-white');
+                monthlyBtn.classList.add('text-gray-400');
+                annualBtn.classList.add('bg-brand-900', 'text-white');
+                annualBtn.classList.remove('text-gray-400');
+            } else {
+                monthlyBtn.classList.add('bg-brand-500', 'text-white');
+                monthlyBtn.classList.remove('text-gray-400');
+                annualBtn.classList.remove('bg-brand-900', 'text-white');
+                annualBtn.classList.add('text-gray-400');
+            }
+            
+            // Update pricing amounts
+            pricingAmounts.forEach(amount => {
+                const monthlyPrice = amount.getAttribute('data-monthly');
+                const annualPrice = amount.getAttribute('data-annual');
+                const price = annual ? annualPrice : monthlyPrice;
+                amount.textContent = price + '€';
+            });
+            
+            // Update billing period text
+            billingPeriods.forEach(period => {
+                period.textContent = annual ? '/an' : '/mois';
+            });
+        }
+
+        monthlyBtn.addEventListener('click', () => updatePricing(false));
+        annualBtn.addEventListener('click', () => updatePricing(true));
+    </script>
+
+</body>
+</html>
